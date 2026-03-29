@@ -1,9 +1,9 @@
-# Neural Network (Backprop)
+# neural-net3
 
-Neural Network (Backprop) — zero-dependency Python implementation.
+Neural network from scratch (backprop). Zero-dependency, single-file Python CLI.
 
 ## Usage
 
 ```bash
-python3 neural_net3.py
+python3 neural_net3.py --help
 ```
